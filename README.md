@@ -1,10 +1,10 @@
 # Lighthouse report
 
-Generated 2026-12-10 03:07 UTC from commit `1ae1992`.
+Generated 2026-12-10 03:18 UTC from commit `7329390`.
 
 | Page | Performance | Accessibility | Best practices | SEO |
 |---|---|---|---|---|
-| /index.html | 🟢 99 | 🟢 95 | 🟢 96 | 🟢 90 |
+| /index.html | 🟢 100 | 🟢 95 | 🟢 96 | 🟢 90 |
 
 🟢 90–100 good · 🟠 50–89 needs improvement · 🔴 0–49 poor
 
@@ -12,10 +12,9 @@ For full explanations and advice, download **lighthouse-html-reports** from the 
 
 ## /index.html
 
-- **Max Potential First Input Delay** (160 ms)
 - **Browser errors were logged to the console**
 - **Touch targets do not have sufficient size or spacing.**
-- **Eliminate render-blocking resources** (Est savings of 190 ms)
+- **Eliminate render-blocking resources** (Est savings of 220 ms)
 - **Document does not have a meta description**
 - **Network dependency tree**
 - **Render blocking requests**
