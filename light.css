@@ -1,0 +1,7 @@
+:root {
+  --color-bg: hsl(0 0% 96%);
+  --color-text: hsl(277 94% 7%);
+  --color-heading: hsl(243 100% 22%);
+  --color-accent: hsl(243 74% 40%);
+  --color-accent-hover: hsl(243 74% 30%);
+}
